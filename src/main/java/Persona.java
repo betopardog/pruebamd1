@@ -1,0 +1,7 @@
+public class Persona {
+    private String nombre;
+    private int edad;
+    private String direccion;
+    private String telefono;
+    private String correo;
+}
